@@ -76,7 +76,8 @@ FEEDS = [
     "https://www.reddit.com/search.rss?q=%22LCD+Soundsystem%22+%22Belly+Up%22&sort=new",
     "https://www.reddit.com/r/lcdsoundsystem/new.rss",
     "https://www.reddit.com/r/Aspen/new.rss",
-    "https://www.google.com/alerts/feeds/00621227001972169396/3793513192982385742"
+    "https://www.google.com/alerts/feeds/00621227001972169396/3793513192982385742",
+    "https://www.google.com/alerts/feeds/00621227001972169396/7665372016533930343",
 ]
 # A post must match all three patterns to trigger an alert.
 RE_ARTIST = re.compile(r"lcd", re.I)
