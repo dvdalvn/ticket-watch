@@ -1,0 +1,41 @@
+name: Ticket Watch
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # every 10 minutes (GitHub's minimum is 5)
+  workflow_dispatch:          # lets you run it manually from the Actions tab
+    inputs:
+      probe:
+        description: "Probe mode: print what each source returns (no alerts, no state saved)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: ticket-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      # Keeps ticket_watch_state.json between runs so alerts only fire on changes.
+      # Each run saves a new cache and the next run restores the most recent one.
+      - name: Restore state
+        uses: actions/cache@v4
+        with:
+          path: ticket_watch_state.json
+          key: ticket-state-${{ github.run_id }}
+          restore-keys: ticket-state-
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run ticket watch
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
+        run: python ticket_watch.py ${{ inputs.probe && '--probe' || '' }}
