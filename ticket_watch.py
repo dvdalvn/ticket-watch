@@ -42,7 +42,7 @@ WATCH_DATES = {"2026-12-30", "2026-12-31"}
 # Official pages. Paste the exact LCD Soundsystem event pages from the Belly Up site
 # (and the ticketing page it links to) here. The more specific the URL, the better.
 OFFICIAL_URLS = [
-    "https://bellyupaspen.com/events/",
+    "https://tickets.bellyupaspen.com/link/event?event=lcd-soundsystem-12-31-26","https://tickets.bellyupaspen.com/link/event?event=lcd-soundsystem-12-30-26"
 ]
 NOTIFY_ON_PAGE_CHANGE = True       # also alert on any change to the LCD section of those pages
 
@@ -59,6 +59,9 @@ PRICE_PAGES = [
      "regex": r"\$\s?([\d,]+)\s*incl\.? fees"},
     {"name": "EventWorld 12/30", "url": "https://www.eventworld.com/lcd-soundsystem-aspen-tickets-12-30-2026/event/547632"},
     {"name": "EventWorld 12/31", "url": "https://www.eventworld.com/lcd-soundsystem-aspen-bilety-12-31-2026/event/547631"},
+    {"name": "Vivid Seats 12/31", "url": "https://www.vividseats.com/lcd-soundsystem-tickets-aspen-belly-up-aspen-12-31-2026--concerts-rock/production/7479641"},
+    {"name": "Cash or Trade 12/31", "url": "https://cashortrade.org/lcd-soundsystem-at-belly-up-aspen-tickets/event/68aa3c29-e3a1-42be-8b9b-5b7127844071"},
+    {"name": "Cash or Trade 12/30", "url": "https://cashortrade.org/lcd-soundsystem-at-belly-up-aspen-tickets/event/7029b194-57b8-4094-a9ea-ef01d45b4243"},
     # Add more by pasting the exact event-page URL for each date, e.g.:
     # {"name": "Vivid Seats 12/30", "url": "https://www.vividseats.com/...."},
     # {"name": "Vivid Seats 12/31", "url": "https://www.vividseats.com/...."},
