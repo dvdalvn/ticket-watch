@@ -42,7 +42,9 @@ WATCH_DATES = {"2026-12-30", "2026-12-31"}
 # Official pages. Paste the exact LCD Soundsystem event pages from the Belly Up site
 # (and the ticketing page it links to) here. The more specific the URL, the better.
 OFFICIAL_URLS = [
-    "https://tickets.bellyupaspen.com/link/event?event=lcd-soundsystem-12-31-26","https://tickets.bellyupaspen.com/link/event?event=lcd-soundsystem-12-30-26"
+    "https://tickets.bellyupaspen.com/link/event?event=lcd-soundsystem-12-31-26",
+    "https://tickets.bellyupaspen.com/link/event?event=lcd-soundsystem-12-30-26",
+    "https://tix.axs.com/qyNwCQAAAACnlx7cAAAAAABT%2fv%2f%2f%2fwD%2f%2f%2f%2f%2fA2F4cwD%2f%2f%2f%2f%2f%2f%2f%2f%2f%2fw%3d%3d/shop/marketplace?axssid=token_33e8db86ae62&locale=en-US&originalReferringURL=https%3A%2F%2Fwww.axs.com%2F%3F__cf_chl_tk%3DTd7_zKNbcOcY3At4GoB.uqLmifeD6RcVMZJTYVxrWbI-1796002860-1.0.1.1-D5YDnfa2TaxLCJHbQfD8MPxOdzc2z1FqX0LjX4uHHSk&axsEventId=1589160",
 ]
 NOTIFY_ON_PAGE_CHANGE = True       # also alert on any change to the LCD section of those pages
 
@@ -78,6 +80,7 @@ FEEDS = [
     "https://www.reddit.com/r/Aspen/new.rss",
     "https://www.google.com/alerts/feeds/00621227001972169396/3793513192982385742",
     "https://www.google.com/alerts/feeds/00621227001972169396/7665372016533930343",
+    "https://www.google.com/alerts/feeds/00621227001972169396/14885443022115661537",
 ]
 # A post must match all three patterns to trigger an alert.
 RE_ARTIST = re.compile(r"lcd", re.I)
